@@ -96,4 +96,4 @@ Built across mobile, web and admin:
 
 ---
 
-<p align="center">☕ Fueled by chai · 🐶 Dog lover · 🏍️ Bike trips</p>
+<p align="center">☕ Fueled by chai · 🏏 Cricket lover · 🏍️ Bike trips</p>
