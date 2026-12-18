@@ -25,7 +25,7 @@ One platform that runs the whole institute, with a separate app for every role:
 
 <p>
   <img src="https://img.shields.io/badge/SaaS-Multi--tenant-6f42c1?style=flat-square" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
   <img src="https://img.shields.io/badge/Mobile_+_Web-02569B?style=flat-square" />
 </p>
